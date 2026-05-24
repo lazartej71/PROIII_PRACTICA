@@ -1,0 +1,38 @@
+:root {
+    --color-fondo: #f0f0f0;
+    --color-primario: #3498db;
+    --color-secundario: #2ecc71;
+    --color-texto: #333;
+}
+
+
+
+
+
+.tabla th, .tabla td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.tabla {
+    width: 100%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: var(--color-fondo);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    align-self: start;
+    
+}
+
+.tabla th {
+    background-color: var(--color-primario);
+    color: var(--color-texto);
+    transition: cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.tabla .id-columna {
+    background-color: var(--color-primario);
+    color: #fff;
+    font-weight: 700;
+}

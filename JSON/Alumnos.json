@@ -1,0 +1,17 @@
+[ 
+{
+    "id" : 0,
+    "nombre" : "Exequiel",
+    "apellido" : "Lazarte",
+    "edad" : 25,
+    "hobbies" : ["programar", "jugar videojuegos", "leer libros"]
+},
+{
+    "Id": 1,
+    "nombre": "Juan",
+    "apellido": "Perez",
+    "edad": 22,
+    "hobbies": ["futbol", "musica", "viajar"]
+ 
+}
+]

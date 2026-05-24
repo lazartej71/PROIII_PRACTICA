@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "John Doe",
+        "email": "JohnDoe@gmail.com",
+        "city": "New York",
+        "country": "USA"
+    }
+    ,
+    {
+        "id": 2,
+        "name": "Bianca",
+        "email": "bianca@gmail.com",
+        "city": "Los Angeles",
+        "country": "USA"
+    }
+]
